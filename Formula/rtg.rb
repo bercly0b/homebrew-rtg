@@ -1,25 +1,25 @@
 class Rtg < Formula
   desc "RTG — a fast Telegram TUI client for the terminal, written in Rust"
-  homepage "https://github.com/bercly0b/rtg"
-  version "0.1.19"
+  homepage "https://rozov1.xyz/projects/rtg/"
+  version "0.1.20"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.19/rtg-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "a5eddb59b805e135e4831757e4176676193ddc1a7782c346e085330069e3d75f"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.1.20/rtg-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "ae0c9c74bbb2599465ece7fe92bc2db2b886a3c5b088f809a540946d37f1ccad"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.19/rtg-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "6fd2e2e83060849cb95465d723730abf5b13d7749ff8c3535f362b70f2e15376"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.1.20/rtg-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "e03ff16282d1a060a8813d8996bb8a31a5b7befb3da9325bc6df1c7b89905b40"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.19/rtg-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "532e64c814e18ad8f63429dc69960ef9d5fa44c4639897f9372ce8a964bf813e"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.1.20/rtg-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "71832c8bf6639213eace8dbe572abb04a887e48b2e788790a8faa923a1a9c66b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.19/rtg-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "49e360be2bde004ba7047e98a5284e3bdb5dabee30693fd869376ea1f4951217"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.1.20/rtg-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "74da268bc3b466433d132bf4ac49ac60aa5e0f594e8f6542e766d658c7fef527"
     end
   end
   license "MIT"
