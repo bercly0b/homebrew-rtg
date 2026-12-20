@@ -1,25 +1,25 @@
 class Rtg < Formula
   desc "RTG — a fast Telegram TUI client for the terminal, written in Rust"
   homepage "https://rozov1.xyz/projects/rtg/"
-  version "0.1.22"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.22/rtg-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "7264fb4f2acb0201059672b30f9e4c92ea0c6e84ab3df21625c6df11d133dfdb"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "1ba9e66612393078eefd647ce429e7e07776a31b0ff0c124e20b18bfca9d8395"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.22/rtg-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "5a896fb8e614200ee83b57e2480a7208e652225344e1e9e612f19033ba6d6470"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "d157fd11d64891f0dfd19165a468f22e7a33d74aa119797055f14ee3e59c2fe8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.22/rtg-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a5e97e9004ac40f886a368ad4849b4f148b8087914659833369f1dbb780c4428"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e6b988a1a00aa32b6e1900704c9b2632b9629482f065e04704f147f97d00edea"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.1.22/rtg-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3aa7ae38055d4bc85427251c871cb74ec68b4790c601ec0cc97fc7798cfdb2f4"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "eb481ab09a12a2a930d445b3999aab546e7f920fb6f3f407753911ede816d8ee"
     end
   end
   license "MIT"
@@ -28,6 +28,7 @@ class Rtg < Formula
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
     "x86_64-apple-darwin":       {},
+    "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
