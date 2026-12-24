@@ -1,25 +1,25 @@
 class Rtg < Formula
   desc "RTG — a fast Telegram TUI client for the terminal, written in Rust"
   homepage "https://rozov1.xyz/projects/rtg/"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "1ba9e66612393078eefd647ce429e7e07776a31b0ff0c124e20b18bfca9d8395"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.3.0/rtg-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "44ab2127d070920ac7a256edd7f7fa549ca075983793fa981347015762d2ad37"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "d157fd11d64891f0dfd19165a468f22e7a33d74aa119797055f14ee3e59c2fe8"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.3.0/rtg-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "a9d003976af3ad804dca33424b439004e44460e6e7f2f3b8b1cb2f0a162bfd24"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e6b988a1a00aa32b6e1900704c9b2632b9629482f065e04704f147f97d00edea"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.3.0/rtg-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0eaf246fed776ebd92e35329d9467c52be0b1f063f4471c33a1d475abe934c92"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bercly0b/rtg/releases/download/v0.2.0/rtg-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "eb481ab09a12a2a930d445b3999aab546e7f920fb6f3f407753911ede816d8ee"
+      url "https://github.com/bercly0b/rtg/releases/download/v0.3.0/rtg-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7a6f3bf7c62dc844b1a349fd071ea58fd6ac72e4b0104b7c25f2536d8f3629b5"
     end
   end
   license "MIT"
